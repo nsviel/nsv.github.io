@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "quarto": "2.0.54",
+  "pagefind": "1.5.2",
+  "title": "TEACHING",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "bundle": "pagefind/",
+  "pages": 22
+}
